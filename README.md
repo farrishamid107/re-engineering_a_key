@@ -1,4 +1,4 @@
-# Ignition Key Design & Manufacturing Project
+# Ignition/Lock Key Design & Manufacturing Project
 
 ## Project Overview
 
